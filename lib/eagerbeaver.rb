@@ -1,5 +1,6 @@
 require "eagerbeaver/version"
 
+# Dummy comment
 class EagerBeaver
   def initialize(model, preloads)
     @model = model
