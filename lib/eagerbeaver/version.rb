@@ -1,3 +1,4 @@
+# Dummy comment in version file
 module Eagerbeaver
   VERSION = "0.1.1"
 end
